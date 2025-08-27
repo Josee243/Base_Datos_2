@@ -1,0 +1,40 @@
+[{
+  "_id": {
+    "$oid": "68af8855278f3fcb8fcf5797"
+  },
+  "Nombre": "Intel Core i7-12700K",
+  "Categoria": "Procesador",
+  "Precio": 380
+},
+{
+  "_id": {
+    "$oid": "68af8855278f3fcb8fcf5798"
+  },
+  "Nombre": "NVIDIA GeForce RTX 4070",
+  "Categoria": "Placa de Video",
+  "Precio": 650
+},
+{
+  "_id": {
+    "$oid": "68af8855278f3fcb8fcf5799"
+  },
+  "Nombre": "Kingston Fury 16GB DDR4",
+  "Categoria": "Memoria RAM",
+  "Precio": 75
+},
+{
+  "_id": {
+    "$oid": "68af8855278f3fcb8fcf579a"
+  },
+  "Nombre": "Samsung 980 Pro 1TB NVMe",
+  "Categoria": "Disco SSD",
+  "Precio": 120
+},
+{
+  "_id": {
+    "$oid": "68af8855278f3fcb8fcf579b"
+  },
+  "Nombre": "MSI B550 Tomahawk",
+  "Categoria": "Motherboard",
+  "Precio": 180
+}]
